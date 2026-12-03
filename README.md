@@ -1,5 +1,26 @@
 # Update Flake Inputs GitHub Action
 
+> [!WARNING]
+> **This project is archived and no longer maintained.**
+>
+> Dependabot supports Nix flakes natively and opens one pull request per
+> flake input, which is what this action was written for. Please use it
+> instead by adding a `.github/dependabot.yml`:
+>
+> ```yaml
+> version: 2
+> updates:
+>   - package-ecosystem: "nix"
+>     directory: "/"
+>     schedule:
+>       interval: "weekly"
+> ```
+>
+> See the
+> [Dependabot documentation](https://docs.github.com/en/code-security/dependabot/working-with-dependabot/dependabot-options-reference)
+> for all options. Unlike this action, Dependabot pull requests trigger CI
+> without needing a separate GitHub App.
+
 A GitHub Action that automatically discovers all `flake.nix` files in your repository and creates pull requests for each Nix flake input update.
 
 ## Quick Start
